@@ -1,0 +1,19 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.ext == "md"
+        - file.path.contains("storage")
+    order:
+      - file.name
+      - Authors
+      - Read Date
+      - Import Date
+      - Executive Summary
+      - tags
+    sort:
+      - property: Read Date
+        direction: DESC
+    columnSize:
+      note.Authors: 184
