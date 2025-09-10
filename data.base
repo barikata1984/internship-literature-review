@@ -13,6 +13,10 @@ views:
       - Executive Summary
       - tags
     sort:
+      - property: Import date
+        direction: DESC
+      - property: Read date
+        direction: DESC
       - property: Read Date
         direction: DESC
     columnSize:
